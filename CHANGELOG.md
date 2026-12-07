@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.1](https://github.com/altertable-ai/altertable-ruby/compare/altertable/v1.4.0...altertable/v1.4.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** remove vulnerable Ruby development dependencies ([#59](https://github.com/altertable-ai/altertable-ruby/issues/59)) ([65d9826](https://github.com/altertable-ai/altertable-ruby/commit/65d9826170b24b2ed5660a92228443d719c09918))
+
 ## [1.4.0](https://github.com/altertable-ai/altertable-ruby/compare/altertable/v1.3.0...altertable/v1.4.0) (2026-11-09)
 
 
