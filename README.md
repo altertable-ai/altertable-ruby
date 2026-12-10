@@ -78,7 +78,7 @@ Altertable.init('pk_live_abc123', mode: :audience)
 Altertable.track('Docs Opened', properties: { section: 'installation' })
 ```
 
-Audience events send only `event`, `timestamp`, and `properties`; distinct, anonymous,
+Audience events send only `mode: "audience"`, `event`, `timestamp`, and `properties`; distinct, anonymous,
 device, and session fields are dropped. `identify` and `alias` are ignored.
 Requests come from your server, so they cannot distinguish browser visitors.
 
@@ -119,7 +119,14 @@ Altertable.alias([
 ])
 ```
 
-A Hash payload posts one object; an Array posts a JSON array on the same endpoint. Omitted `timestamp` values default to the current time as ISO 8601.
+A Hash payload posts one object; an Array posts a JSON array on the same endpoint.
+Server batches are sent as one request, without client-side chunking or a
+`maxBatchSize` option. Omitted `timestamp` values default to the current time as ISO 8601.
+
+The SDK is checked against Product Analytics spec `v0.14.0` in the pinned `specs/`
+submodule. Before upgrading from environment-based routing, replace any unbound
+legacy API key with a key bound to the target environment. A deprecated
+`environment` value cannot repair an `environment-not-found` response.
 
 ## Configuration
 
