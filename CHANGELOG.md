@@ -22,6 +22,10 @@
 
 ## [Unreleased]
 
+### Tests
+
+* Align the spec pin with v0.14.0 and verify audience/environment fixtures, server batch passthrough, and API error handling over real HTTP with all three adapters. Existing audience and routing behavior is unchanged.
+
 ### Features
 
 * Add `mode: :audience` to collect events without identity fields. Product mode remains the default.
